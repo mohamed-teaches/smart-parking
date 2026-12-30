@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مواقف ذكية | كفاءة العرض والطلب على الحوسبة — الصفحة الرئيسية</title>
+<meta name="description" content="موقع من خمس صفحات عن خدمات مواقف السيارات: كيف تعمل الأنظمة الذكية، وأين ترفع الكفاءة، وبأي كلفة من قدرة الحوسبة، وما أثرها في الوقت والوقود والانبعاثات.">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8.5 19.5V4.5h4.8a4.4 4.4 0 0 1 0 8.8H8.5"></path>
+          <circle cx="17.6" cy="18.4" r="1.3" fill="#e79b34" stroke="none"></circle>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">مواقف ذكية</span>
+        <span class="brand-sub">مشروع البرمجة والذكاء الاصطناعي — بكالوريا ٢</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      القائمة
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+        <li><a href="how-it-works.html">كيف يعمل النظام</a></li>
+        <li><a href="efficiency.html">الكفاءة والطلب الحسابي</a></li>
+        <li><a href="impact.html">الأثر</a></li>
+        <li><a href="team.html">الفريق والمصادر</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- الواجهة -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow on-dark">معرض المشروعات العشرة · المنتج الأول</span>
+        <h1>خدمات مواقف السيارات: بين كفاءة المقدمة والطلب المتزايد على الحوسبة</h1>
+        <p class="lead">
+          المواقف الذكية لا تخلق أماكن جديدة، بل ترفع كفاءة الأماكن الموجودة عبر الاستشعار والتحليل
+          والتنبؤ والتسعير اللحظي. والحجة التي يدافع عنها هذا الموقع في سطر واحد: كل درجة كفاءة نكسبها
+          في الشارع تُدفع من حساب جديد هو قدرة الحوسبة — بيانات أكثر، ومعالجة أكثر، وطاقة أكثر.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="how-it-works.html">ابدأ من كيف يعمل النظام</a>
+          <a class="btn btn-ghost" href="efficiency.html">إلى جوهر المشكلة: الكفاءة مقابل الحوسبة</a>
+        </div>
+      </div>
+
+      <div class="tool" id="parking-demo" aria-labelledby="demo-title">
+        <div class="tool-head">
+          <h3 id="demo-title">لوحة مواقف تفاعلية</h3>
+          <span class="hint">نموذج تعليمي، لا بيانات حقيقية</span>
+        </div>
+        <div class="tool-body">
+          <div class="demo-stats">
+            <div class="demo-stat"><div class="k">متاح</div><div class="v" id="demo-free">15</div></div>
+            <div class="demo-stat"><div class="k">مشغول</div><div class="v" id="demo-busy">9</div></div>
+            <div class="demo-stat"><div class="k">نسبة الإشغال</div><div class="v" id="demo-rate">38%</div></div>
+          </div>
+          <div class="meter" aria-hidden="true"><i id="demo-meter" style="width:38%"></i></div>
+          <div class="slots" id="slot-grid" aria-label="شبكة المواقف"></div>
+          <div class="legend">
+            <span><i style="background:#eaf7f2;border:1px solid #cfe0d9"></i> متاح</span>
+            <span><i style="background:#fdeceb;border:1px solid #f0c6c1"></i> مشغول</span>
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn-dark btn-sm" type="button" id="demo-rush">محاكاة ساعة الذروة</button>
+            <button class="btn btn-outline btn-sm" type="button" id="demo-reset">تفريغ اللوحة</button>
+          </div>
+          <p class="note" id="demo-status" style="margin-top:14px">جاهز. اضغط على أي موقف لتحجزه أو لتحرره.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الأرقام -->
+  <section class="section tight">
+    <div class="container">
+      <div class="stat-strip">
+        <div class="stat">
+          <div class="value">30%</div>
+          <div class="label">متوسط نسبة السيارات التي كانت تبحث عن موقف من إجمالي حركة المرور، في ست عشرة دراسة بين 1927 و2001.</div>
+          <div class="source">دونالد شوب، <a href="https://escholarship.org/uc/item/55s7079f" target="_blank" rel="noopener">Cruising for Parking</a>، 2006</div>
+        </div>
+        <div class="stat">
+          <div class="value">43%</div>
+          <div class="label">انخفاض زمن البحث عن موقف في مناطق مشروع SFpark بسان فرانسيسكو (من 11.6 إلى 6.6 دقيقة).</div>
+          <div class="source">SFMTA، <a href="https://www.sfmta.com/sites/default/files/reports-and-documents/2018/08/sfpark_pilot_project_evaluation.pdf" target="_blank" rel="noopener">تقييم مشروع SFpark</a></div>
+        </div>
+        <div class="stat">
+          <div class="value">17 ساعة</div>
+          <div class="label">متوسط ما يقضيه السائق في الولايات المتحدة سنوياً في البحث عن موقف، بتكلفة 345 دولاراً للسائق.</div>
+          <div class="source">INRIX، <a href="https://inrix.com/press-releases/parking-pain-us/" target="_blank" rel="noopener">دراسة 2017</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الحجة -->
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">فكرة المشروع</span>
+        <h2>المشكلة ليست في عدد الأماكن وحدها، بل في المعلومات</h2>
+        <p class="lead">
+          الموقف الفارغ موجود في المدينة، لكن السائق لا يعرف مكانه. فيدور حول نفسه بحثاً عنه،
+          فيستهلك وقتاً ووقوداً ويضيف زحاماً. النظام الذكي يحل هذه الفجوة المعلوماتية: يقيس الإشغال،
+          ينقله إلى السائق قبل وصوله، ويتوقع ما سيحدث بعد ساعة.
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">١ · الفجوة</span>
+          <h3>معلومة غائبة عن الطريق</h3>
+          <p>عرض المواقف ثابت، والطلب متغير على مدار اليوم. النتيجة أن جزءاً من حركة المرور لا ينقل أحداً ولا شيئاً، بل يبحث فقط.</p>
+        </article>
+        <article class="card">
+          <span class="num">٢ · الحل</span>
+          <h3>كفاءة بدل إنشاء مواقف جديدة</h3>
+          <p>استشعار لكل مكان، وربطها بشبكة، وتحليل يوجّه السائق إلى مكان محدد قبل أن يصل. الكفاءة هنا تأتي من إعادة توزيع الموجود.</p>
+        </article>
+        <article class="card">
+          <span class="num">٣ · الكلفة</span>
+          <h3>طلب متزايد على الحوسبة</h3>
+          <p>كل مستشعر يرسل باستمرار، وكل كاميرا تنتج فيديو، وكل نموذج تنبؤ يحتاج معالجة. الفائدة في الشارع، والفجوة على الخادم.</p>
+        </article>
+      </div>
+
+      <div class="callout teal">
+        <h3>بمصطلحات الكتاب المدرسي</h3>
+        <p>
+          <strong>الحوسبة السحابية</strong> هي تكنولوجيا المعلومات المقدَّمة كخدمة عبر الإنترنت، و<strong>الحوسبة الطرفية</strong>
+          هي معالجة البيانات على الجهاز نفسه فوراً بدلاً من إرسالها إلى السحابة. عنوان المشروع كله مفاضلة بينهما:
+          كل كفاءة نكسبها في الشارع تحتاج قدراً من الحوسبة، والسؤال أين تُعالَج بياناتها ولماذا.
+        </p>
+        <p class="note">التعريفان من الكتاب المدرسي، الوحدة الأولى، الدرس ١-١. وخريطة المنهج كاملة في <a href="team.html">صفحة الفريق والمصادر</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- مخرجات الطلاب الخمسة -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">مخرجات الطلاب الخمسة</span>
+        <h2>خمس صفحات، خمس مساهمات، موقع واحد</h2>
+        <p class="lead">قُسّم الموضوع إلى خمسة أسئلة مترابطة، ولكل سؤال صفحة مستقلة تصلح أن تُقرأ وحدها، ثم تُجمع كلها في هذا الموقع.</p>
+      </div>
+      <div class="grid grid-five">
+        <article class="card">
+          <span class="num">الطالب الأول · هذه الصفحة</span>
+          <h3>الرئيسية: طرح الموضوع والحجة</h3>
+          <p>تعريف الخدمة، وبيان المشكلة، وعرض حجة الموقع كاملة، ونموذج تفاعلي للمواقف.</p>
+          <p><a href="index.html">أنت هنا</a></p>
+        </article>
+        <article class="card">
+          <span class="num">الطالب الثاني</span>
+          <h3>كيف يعمل النظام من المستشعر إلى التطبيق</h3>
+          <p>الطبقات الأربع، ورحلة السيارة خطوة بخطوة، ومقارنة تقنيات كشف الإشغال، وحدود الحوسبة الطرفية والسحابية.</p>
+          <p><a href="how-it-works.html">افتح الصفحة ←</a></p>
+        </article>
+        <article class="card">
+          <span class="num">الطالب الثالث</span>
+          <h3>الكفاءة والطلب المتزايد على الحوسبة</h3>
+          <p>من أين تأتي الكفاءة، وأين تذهب الحوسبة، وحاسبة تُظهر كيف يتضاعف الحمل مع كل موقف وكاميرا نضيفها.</p>
+          <p><a href="efficiency.html">افتح الصفحة ←</a></p>
+        </article>
+        <article class="card">
+          <span class="num">الطالب الرابع</span>
+          <h3>الأثر: الوقت والوقود والانبعاثات والزحام</h3>
+          <p>ما الذي يتغير فعلاً في الشارع، مع حاسبة تقديرية للتوفير، وبيان واضح لحدود الأرقام.</p>
+          <p><a href="impact.html">افتح الصفحة ←</a></p>
+        </article>
+        <article class="card">
+          <span class="num">الطالب الخامس</span>
+          <h3>الفريق والمنهجية والمصادر</h3>
+          <p>توزيع العمل، وكيف تحققنا من الأرقام، وما هو منسوب إلى مصدره وما هو تقدير توضيحي.</p>
+          <p><a href="team.html">افتح الصفحة ←</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- الخط الزمني: خيط تاريخي يربط المواقف بتزايد الطلب على الحوسبة -->
+  <section class="section alt" id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">خط زمني</span>
+        <h2>من عدّاد بعملة معدنية إلى طلب متزايد على الحوسبة</h2>
+        <p class="lead">
+          لم تبدأ مشكلة المواقف بالحوسبة. بدأت بالعجلة، ثم بالعداد الميكانيكي، ثم بالشبكة.
+          في كل محطة من المحطات التالية أُضيفت طبقة جديدة من الأجهزة والبيانات، حتى صار لكل موقف
+          حضور رقمي دائم على الشبكة.
+        </p>
+      </div>
+
+      <ol class="timeline">
+        <li class="tl-item">
+          <div class="tl-year">1901</div>
+          <div class="tl-card">
+            <h3>أول مبنى مواقف متعدد الطوابق</h3>
+            <p>افتتحته شركة City &amp; Suburban Electric Carriage Company في شارع 6 دينمان بلندن: سبعة طوابق تتسع لنحو 100 سيارة، تُخزَّن وتُخدم وتُسلَّم لصاحبها عند الطلب.</p>
+            <span class="tl-compute zero">الحوسبة: لا شيء — المبنى والحراسة فقط</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-year">1905</div>
+          <div class="tl-card">
+            <h3>أول نظام مواقف آلي في باريس</h3>
+            <p>في مرآب شارع دو بونتيو (Garage Rue de Ponthieu) حمل مصعد داخلي السيارة إلى طابق أعلى حيث يوقفها عامل. أول انتقال من «مكان» إلى «عملية منظمة».</p>
+            <span class="tl-compute zero">الحوسبة: تحكم ميكانيكي بلا معالجة بيانات</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-year">1918</div>
+          <div class="tl-card">
+            <h3>أول جراج متعدد الطوابق في الولايات المتحدة</h3>
+            <p>بناه فندق لا سال في شيكاغو على خمسة طوابق ليتسع لنحو 350 سيارة، وبدأت المدن تشترط مواقف للمباني الجديدة.</p>
+            <span class="tl-compute zero">الحوسبة: لا شيء — العرض يزيد، والمعلومة ما زالت غائبة</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-year">16 يوليو 1935</div>
+          <div class="tl-card">
+            <h3>أول عدّاد مواقف في العالم — أوكلاهوما سيتي</h3>
+            <p>ثُبِّت عدّاد «بارك-أو-ميتر» رقم 1 بخمسة سنتات للساعة، ثم 175 عدّاداً على أربعة عشر حاجزاً في وسط المدينة، بفكرة كارل ماجي. وبحلول أوائل الأربعينيات تجاوز عدد العدادات في الولايات المتحدة 140 ألفاً.</p>
+            <span class="tl-compute">الحوسبة: عدّاد ميكانيكي — أول قياس آلي للطلب</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-year">1971</div>
+          <div class="tl-card">
+            <h3>أول نظام إرشاد مواقف في آخن بألمانيا</h3>
+            <p>ظهر نظام PGIS يعتمد على عدّ الداخلين والخارجين، ومركز تحكم، ولافتات إلكترونية متغيرة على الطرق تعرض عدد الأماكن المتاحة في كل جراج.</p>
+            <span class="tl-compute">الحوسبة: أول حمل حقيقي — جمع ومعالجة وعرض على الشبكة</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-year">2011</div>
+          <div class="tl-card">
+            <h3>مستشعرات في الرصيف: مشروع SFpark</h3>
+            <p>استخدم المشروع في سان فرانسيسكو مستشعرات لاسلكية مدفونة في كل مكان، تقيس المجال المغناطيسي لكشف السيارة، وترسل عبر شبكة مرحّلات إلى بوابة ثم إلى خوادم المشروع، مع تسعير يتغير حسب الطلب.</p>
+            <span class="tl-compute">الحوسبة: بث لحظي من كل مكان + مستودع بيانات مركزي</span>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-year">اليوم</div>
+          <div class="tl-card">
+            <h3>كاميرات وتطبيقات وتنبؤ بالطلب</h3>
+            <p>رؤية حاسوبية تقرأ اللوحات وتعدّ السيارات، وتطبيقات تحجز المكان قبل الوصول، ونماذج تتوقع إشغال الشارع بعد ساعة. ومعها يتضخم الطلب على مراكز البيانات: استهلكت نحو 1.5% من كهرباء العالم في 2025، ويتوقع أن تقترب من 3% بحلول 2030.</p>
+            <span class="tl-compute">الحوسبة: تعلّم آلي وطاقة — هنا يقع السؤال الاقتصادي</span>
+          </div>
+        </li>
+      </ol>
+      <p class="note" style="margin-top:20px">
+        المحطات أعلاه مبنية على مصادر تاريخية منشورة، وروابطها في <a href="team.html">صفحة المصادر</a>.
+        أرقام الكهرباء من تقرير وكالة الطاقة الدولية عن الطاقة والذكاء الاصطناعي.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================================================================
+       أسماء الطلاب: هذا هو المكان الوحيد الذي تُكتب فيه الأسماء.
+       استبدل «اسم الطالب الأول» … «اسم الطالب الخامس» بالأسماء الحقيقية.
+       ================================================================== -->
+  <section class="section" id="team">
+    <div class="container">
+      <div class="credits">
+        <span class="eyebrow on-dark">فريق العمل</span>
+        <h2>خمسة طلاب، خمس صفحات</h2>
+        <p class="lead">مرّ بالصفحة كما تمرّ بأسماء فريق في نهاية فيلم: كل اسم يظهر في دوره عند وصوله إلى الشاشة.</p>
+
+        <ol class="credit-list">
+          <li class="credit">
+            <span class="idx">١</span>
+            <span class="nm">اسم الطالب الأول<small>الرئيسية — طرح الموضوع والحجة</small></span>
+            <span class="rl"><b>المخرج:</b> الصفحة الرئيسية ونموذج المواقف التفاعلي</span>
+          </li>
+          <li class="credit">
+            <span class="idx">٢</span>
+            <span class="nm">اسم الطالب الثاني<small>كيف يعمل النظام</small></span>
+            <span class="rl"><b>المخرج:</b> شرح الطبقات وتقنيات كشف الإشغال</span>
+          </li>
+          <li class="credit">
+            <span class="idx">٣</span>
+            <span class="nm">اسم الطالب الثالث<small>الكفاءة والطلب الحسابي</small></span>
+            <span class="rl"><b>المخرج:</b> حاسبة الحمل الحسابي وميزان الكفاءة</span>
+          </li>
+          <li class="credit">
+            <span class="idx">٤</span>
+            <span class="nm">اسم الطالب الرابع<small>الأثر</small></span>
+            <span class="rl"><b>المخرج:</b> حاسبة الوقت والوقود والانبعاثات</span>
+          </li>
+          <li class="credit">
+            <span class="idx">٥</span>
+            <span class="nm">اسم الطالب الخامس<small>الفريق والمنهجية والمصادر</small></span>
+            <span class="rl"><b>المخرج:</b> التحقق من الأرقام وتوثيق المصادر</span>
+          </li>
+        </ol>
+
+        <p class="credits-note">
+          الأسماء أعلاه حقول مؤقتة موضوعة عن قصد في هذا القسم وحده داخل ملف index.html،
+          ويُستبدل كل اسم بسطر واحد فقط دون أي تغيير في التصميم.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="container">
+      <div class="next-link">
+        <div>
+          <div class="t">الصفحة التالية</div>
+          <strong>كيف يعمل نظام المواقف الذكي؟</strong>
+        </div>
+        <a class="btn btn-dark" href="how-it-works.html">المستشعر ← الشبكة ← المعالجة ← القرار</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8.5 19.5V4.5h4.8a4.4 4.4 0 0 1 0 8.8H8.5"></path>
+              <circle cx="17.6" cy="18.4" r="1.3" fill="#e79b34" stroke="none"></circle>
+            </svg>
+          </span>
+          <span class="brand-name" style="color:#fff">مواقف ذكية</span>
+        </div>
+        <p>موقع من خمس صفحات، من إنتاج طلاب الصف الثاني بكالوريا في مادة البرمجة والذكاء الاصطناعي، ضمن معرض المشروعات العشرة.</p>
+      </div>
+      <div>
+        <h4>الصفحات</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="how-it-works.html">كيف يعمل النظام</a></li>
+          <li><a href="efficiency.html">الكفاءة والطلب الحسابي</a></li>
+          <li><a href="impact.html">الأثر</a></li>
+          <li><a href="team.html">الفريق والمصادر</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>عن الموقع</h4>
+        <p>إشراف: م. محمد رمضان.<br>
+        الموقع ثابت بالكامل: HTML وCSS وJavaScript فقط، ويعمل بفتح ملف index.html دون إنترنت.</p>
+        <p>جميع الأرقام المنسوبة إلى مصادرها مذكورة مع روابطها في صفحة المصادر، والحسابات تقديرية بافتراضات معلنة.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> مشروع مدرسي — مادة البرمجة والذكاء الاصطناعي.</span>
+      <span>لا خطوط خارجية، ولا مكتبات، ولا اتصال مطلوب.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
